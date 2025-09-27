@@ -1,0 +1,198 @@
+{ 
+    margin : 0px ;
+    padding: 0px;
+    box-sizing: border- box ;
+    font-family:'popin'; sans serif;
+    scroll-behavor:smooth;
+}
+
+p{ 
+    font-weight:300 ;
+    color: blue;
+}
+
+header{
+    position:fixed;
+    top:0%;
+    left:0%
+    pading:20px;
+    width:100%;
+    z-index: inddex;
+    margin -left :10px;
+}
+
+logo {
+    color :aquamarine;
+    font-weight:bold;
+    font-size:2em;
+    text-decoration:none;
+}
+.logo span{
+    color:brown;
+}
+.navbar{
+    display:flex;
+    position:relative;
+}
+.navbarli{
+    list-style:none;
+}
+.navbar a{
+    color:blanchedalmond
+    text-decoration:none;
+    margin left :30px;
+    font -weight:700; 
+}
+.btn-reserve{
+    padding: 10px 20px;
+    background-color: bisque;
+    margin-top:-10px;
+    text-transform:uppercase;
+}
+.btn-reserve:hover{
+    background-color: black;
+    transition:ease-out;
+}
+header.navbarli a:hover{
+    color:aqua;
+    border-bottom:2px solid #fb911f;
+    border-botton:2px solid #fb911f;
+}
+   .baniere {
+    position:relative
+    width :100px;
+    min-height: height 100vh;
+    display:flex;
+    justify -content:center;
+    align-items:center;
+    background:url(./images/pageheader.banner.jpg);
+    background.size:cover;
+   }
+   .baniere.contenu{
+    max: width 70px;
+    text-align:center;
+   }
+   .bannniere.contenu h2{
+    color:blueviolet;
+    ;;font-size:3em;
+    text-transform:capitalillze;
+   }
+   .contenu p:nth-child(2){
+    color:aliceblue;
+    font-size:1.2em;
+   }
+   .btn1{
+    font-size:1em;
+    color:beige;
+    background: bisque;
+    padding:10px 20 px;
+    margin-top:20px;
+    text-transform:uppercase;
+    text-decoration:none
+    letter-spacing:2px;
+    transition :0.5s
+    margin-left:10px;
+   }
+   .btn2{
+   font-size:1em;
+   color:#fff
+   bachground:#2a963
+   padding:10px 20px 
+   display:inline-block
+   margin-top:20px
+   text-decortion:none
+   text-transform:uppercase
+   letter-spacing:2px
+   transition:0.5s
+   margin -left:10px
+}
+.btn1:hower{
+    letter-spacing:4px;
+}
+section{
+    padding:10px;
+}
+.ron{
+    position:relative;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+}
+.rom.col50{
+    position:relative;
+    width:48%
+    justify-content:center;
+    align-items:center;
+}
+.rom.col50 h2{
+    margin-bottom: 20px;
+}
+.titre-texte{
+    color:black;
+    font-size:2em;
+    font-weight: 300px;
+    text-transform: capitalize;
+
+}
+
+.titre-texte span{
+    color: #fb911f;
+    font-size: 1.5em;
+    font-weight: 700px;
+}
+.rom.col50 img{
+    height: 450px;
+    width: 600;
+    position:relative;
+
+}
+
+.titre{
+    display: flex;
+    width: 100%;
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+
+}
+
+.menu{
+    margin-top: -100px;
+}
+menu.conten.u{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+     margin-top:40px ;
+}
+
+.menu.contenu.box{
+    width: 350px;
+    margin-top: 20px;
+    border: 20px;solide: #000;
+    box-shadow: 20px 15px 35px rgba(red, green, blue, alpha)
+
+}
+
+.menu.contenu.box .imbox{
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+.menu.contenu.box.inbox img{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.menu.contenu.box.text{
+    text-align: center;
+    font-weight: 300px;
+    color: #fb911f;
+}
+
+.menu.contenu.box.text h3{
+    font-weight: 400;
+}
